@@ -1,0 +1,16 @@
+crewai
+crewai_tools
+python-dotenv
+langchain_google_genai
+load_dotenv
+fastapi
+uvicorn
+streamlit
+pydantic
+requests
+openai
+crewai[google-genai]
+groq
+seaborn
+matplotlib
+pandas
